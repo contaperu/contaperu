@@ -261,13 +261,18 @@ MOTIVOS = {
     "largo": "con una serie-número más larga que su columna de CONCAR, que no se puede cortar sin cambiarla",
 }
 
-# Formato de la plantilla oficial de CONCAR: solo estas
-# 27 columnas llevan ancho propio; las demas quedan al ancho default de Excel.
+# Los anchos de columna: los de la plantilla oficial de CONCAR con los que un contador ajustó a mano sobre un archivo
+# exportado, para que los datos se lean enteros (06-dic-2026, el Excel de compras de agosto). Cambió la C, el número de
+# comprobante, de 18.71 a 16; la F, la glosa principal, de 41.43 a 47.09; la G, el tipo de cambio, de 18.71 a 14.45; y
+# ganaron ancho propio la L (anexo), la P y la Q (importes en dólares y en soles), la S (número de documento), la U
+# (vencimiento), y la AK y la AL (bases de la detracción). En las demás su archivo difiere en dos centésimas, que es lo
+# que Excel redondea al guardar, y se dejaron como estaban. Las siete sin ancho —H, AD, AE, AG, AH, AN y AO— quedan al
+# ancho por defecto de Excel, como en la plantilla.
 ANCHOS = {
-    "A": 17.29, "B": 12.71, "C": 18.71, "D": 13.71, "E": 11.71, "F": 41.43, "G": 18.71, "I": 16.71,
-    "J": 14.71, "K": 15.71, "M": 16.71, "N": 12.71, "O": 18.71, "R": 17.71, "T": 16.71, "V": 15.71,
-    "W": 41.14, "X": 15.71, "Y": 18.71, "Z": 14.71, "AA": 16.71, "AB": 14.71, "AC": 15.71, "AF": 19.71,
-    "AI": 17.71, "AJ": 22.71, "AM": 18.71,
+    "A": 17.29, "B": 12.71, "C": 16.0, "D": 13.71, "E": 11.71, "F": 47.09, "G": 14.45, "I": 16.71,
+    "J": 14.71, "K": 15.71, "L": 15.45, "M": 16.71, "N": 12.71, "O": 18.71, "P": 14.36, "Q": 14.36, "R": 17.71,
+    "S": 12.54, "T": 16.71, "U": 14.09, "V": 15.71, "W": 41.14, "X": 15.71, "Y": 18.71, "Z": 14.71, "AA": 16.71,
+    "AB": 14.71, "AC": 15.71, "AF": 19.71, "AI": 17.71, "AJ": 22.71, "AK": 12.0, "AL": 12.0, "AM": 18.71,
 }
 
 # En qué columnas puede ir el centro de costo (John, 13-sep-2026: el dato se guarda una vez y la sección de cada sistema

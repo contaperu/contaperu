@@ -4,6 +4,20 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 El versionado del **paquete** es [SemVer](https://semver.org/lang/es/); el del **estándar
 `open-accounting`** (antes `pe-ledger`) va por su cuenta y se documenta en `estandar/LEEME.md`.
 
+## [16.2.1] — 2026-12-06
+
+**El Excel de CONCAR sale con los anchos que un contador ajustó para leerlo entero.** Abrió un archivo exportado,
+ensanchó y estrechó las columnas hasta que los datos se veían completos, y esos anchos pasan a ser los del driver. Solo
+cambia la forma del archivo: ninguna celda, ningún valor, nada que CONCAR lea al importar.
+
+### Cambia
+
+- **Tres columnas cambian de ancho**: la C (número de comprobante) de 18.71 a 16, la F (glosa principal) de 41.43 a
+  47.09 y la G (tipo de cambio) de 18.71 a 14.45.
+- **Siete columnas ganan ancho propio**: la L (anexo) 15.45, la P y la Q (importes en dólares y en soles) 14.36, la S
+  (número de documento) 12.54, la U (vencimiento) 14.09, y la AK y la AL (bases de la detracción) 12.
+- El snapshot de forma (`concar_formato.json`) se regraba con esos anchos y nada más.
+
 ## [16.2.0] — 2026-11-26
 
 **La base MCP se congela.** Su primer integrador la adoptó entera —su conector de 51 herramientas corre sobre el

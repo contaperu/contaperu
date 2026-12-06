@@ -677,7 +677,7 @@ def test_xlsx_con_la_plantilla_de_concar():
     assert ws.row_dimensions[4].height == 15.8 and ws.freeze_panes == "A4" and ws.auto_filter.ref == "A3:AO3"
     # OJO: acceder a column_dimensions["AO"] la CREA con el default de openpyxl (13);
     # el "sin ancho propio" se pregunta por membresia, no por el valor.
-    assert "AO" not in ws.column_dimensions and ws.column_dimensions["F"].width == 41.43
+    assert "AO" not in ws.column_dimensions and ws.column_dimensions["F"].width == 47.09
     # Datos desde la fila 4: factura (3 filas) + boleta sin IGV (2 filas)
     assert [ws[f"N{r}"].value for r in range(4, 9)] == ["D", "D", "H", "D", "H"]
     assert [ws[f"C{r}"].value for r in range(4, 9)] == ["080020"] * 3 + ["080001"] * 2
